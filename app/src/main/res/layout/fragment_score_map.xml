@@ -1,0 +1,12 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="8dp" android:background="@drawable/board_background">
+ <org.osmdroid.views.MapView android:id="@+id/score_map" android:layout_width="match_parent" android:layout_height="match_parent" />
+ <TextView android:id="@+id/map_message" android:layout_width="match_parent" android:layout_height="wrap_content"
+  android:layout_gravity="top" android:background="#DD102338" android:padding="8dp" android:gravity="center"
+  android:textColor="#FFFFFF" android:textSize="12sp" android:text="No score locations available" />
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|end"
+  android:background="#DDFFFFFF" android:padding="4dp" android:text="Map tiles require internet" android:textColor="#17263A" android:textSize="10sp" />
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|start"
+  android:background="#DDFFFFFF" android:padding="4dp" android:text="© OpenStreetMap contributors"
+  android:textColor="#17263A" android:textSize="10sp" />
+</FrameLayout>

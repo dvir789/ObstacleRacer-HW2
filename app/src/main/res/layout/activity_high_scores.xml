@@ -1,0 +1,14 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:id="@+id/scores_root" android:layout_width="match_parent" android:layout_height="match_parent"
+ android:background="@drawable/arcade_background" android:orientation="vertical" android:paddingHorizontal="16dp">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="56dp" android:gravity="center_vertical" android:orientation="horizontal">
+  <TextView android:id="@+id/scores_back" android:layout_width="48dp" android:layout_height="match_parent" android:gravity="center"
+   android:text="‹" android:textSize="32sp" android:textColor="#70DBEF" android:clickable="true" android:focusable="true" android:contentDescription="Back to main menu" />
+  <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+   android:text="HIGH SCORES" android:textColor="#F4F9FF" android:textStyle="bold" android:textSize="23sp" android:fontFamily="sans-serif-condensed" />
+ </LinearLayout>
+ <androidx.fragment.app.FragmentContainerView android:id="@+id/scores_table_container"
+  android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+ <androidx.fragment.app.FragmentContainerView android:id="@+id/scores_map_container"
+  android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginBottom="12dp" />
+</LinearLayout>

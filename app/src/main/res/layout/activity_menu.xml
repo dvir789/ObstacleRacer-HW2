@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:id="@+id/menu_root" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/arcade_background">
+ <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center"
+ android:orientation="vertical" android:paddingHorizontal="24dp" android:paddingVertical="24dp">
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="✈"
+ android:textColor="#70DBEF" android:textSize="44sp" />
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FLIGHT CONTROL"
+ android:letterSpacing="0.22" android:textColor="#70DBEF" android:textSize="12sp" android:textStyle="bold" />
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center"
+ android:text="OBSTACLE RACER" android:textColor="#F4F9FF" android:fontFamily="sans-serif-condensed" android:textSize="32sp" android:textStyle="bold" />
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+ android:layout_marginBottom="18dp" android:text="SELECT YOUR MISSION" android:textColor="#A9BDCE" android:letterSpacing="0.12" android:textSize="11sp" />
+ <LinearLayout android:id="@+id/menu_slow" android:layout_width="match_parent" android:layout_height="76dp"
+ android:layout_marginBottom="10dp" android:background="@drawable/control_button" android:clickable="true"
+ android:focusable="true" android:gravity="center_vertical" android:orientation="vertical" android:paddingHorizontal="20dp"
+ android:contentDescription="◀  SLOW MODE BUTTON CONTROLS">
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="◀  SLOW MODE"
+ android:textColor="#DDF8FF" android:textSize="18sp" android:textStyle="bold" />
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp"
+ android:text="BUTTON CONTROLS" android:textColor="#9FB9CC" android:textSize="11sp" />
+ </LinearLayout>
+<LinearLayout android:id="@+id/menu_fast" android:layout_width="match_parent" android:layout_height="76dp"
+ android:layout_marginBottom="10dp" android:background="@drawable/control_button" android:clickable="true"
+ android:focusable="true" android:gravity="center_vertical" android:orientation="vertical" android:paddingHorizontal="20dp"
+ android:contentDescription="⚡  FAST MODE BUTTON CONTROLS">
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="⚡  FAST MODE"
+ android:textColor="#DDF8FF" android:textSize="18sp" android:textStyle="bold" />
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp"
+ android:text="BUTTON CONTROLS" android:textColor="#9FB9CC" android:textSize="11sp" />
+ </LinearLayout>
+<LinearLayout android:id="@+id/menu_sensor" android:layout_width="match_parent" android:layout_height="76dp"
+ android:layout_marginBottom="10dp" android:background="@drawable/control_button" android:clickable="true"
+ android:focusable="true" android:gravity="center_vertical" android:orientation="vertical" android:paddingHorizontal="20dp"
+ android:contentDescription="◈  SENSOR MODE TILT TO STEER AND CONTROL SPEED">
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="◈  SENSOR MODE"
+ android:textColor="#DDF8FF" android:textSize="18sp" android:textStyle="bold" />
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp"
+ android:text="TILT TO STEER AND CONTROL SPEED" android:textColor="#9FB9CC" android:textSize="11sp" />
+ </LinearLayout>
+<LinearLayout android:id="@+id/menu_scores" android:layout_width="match_parent" android:layout_height="76dp"
+ android:layout_marginBottom="10dp" android:background="@drawable/control_button" android:clickable="true"
+ android:focusable="true" android:gravity="center_vertical" android:orientation="vertical" android:paddingHorizontal="20dp"
+ android:contentDescription="★  HIGH SCORES MISSION LEADERBOARD">
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="★  HIGH SCORES"
+ android:textColor="#DDF8FF" android:textSize="18sp" android:textStyle="bold" />
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp"
+ android:text="MISSION LEADERBOARD" android:textColor="#9FB9CC" android:textSize="11sp" />
+ </LinearLayout>
+ </LinearLayout></ScrollView></FrameLayout>

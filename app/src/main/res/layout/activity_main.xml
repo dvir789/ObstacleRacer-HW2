@@ -29,8 +29,51 @@
             </LinearLayout>
         </LinearLayout>
 
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:orientation="horizontal"><LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="56dp"
+                android:layout_marginHorizontal="2dp" android:background="@drawable/hud_chip"
+                android:gravity="center" android:orientation="vertical" android:paddingHorizontal="4dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:text="DISTANCE" android:textColor="#A9BDCE" android:textSize="11sp" />
+                <TextView android:id="@+id/hud_distance" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:singleLine="true" android:autoSizeTextType="uniform"
+                    android:autoSizeMinTextSize="10sp" android:autoSizeMaxTextSize="20sp" android:autoSizeStepGranularity="1sp"
+                    android:textColor="#70DBEF" android:textSize="20sp" android:textStyle="bold" />
+            </LinearLayout>
+<LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="56dp"
+                android:layout_marginHorizontal="2dp" android:background="@drawable/hud_chip"
+                android:gravity="center" android:orientation="vertical" android:paddingHorizontal="4dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:text="COINS" android:textColor="#A9BDCE" android:textSize="11sp" />
+                <TextView android:id="@+id/hud_coins" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:singleLine="true" android:autoSizeTextType="uniform"
+                    android:autoSizeMinTextSize="10sp" android:autoSizeMaxTextSize="20sp" android:autoSizeStepGranularity="1sp"
+                    android:textColor="#FFD348" android:textSize="20sp" android:textStyle="bold" />
+            </LinearLayout>
+<LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="56dp"
+                android:layout_marginHorizontal="2dp" android:background="@drawable/hud_chip"
+                android:gravity="center" android:orientation="vertical" android:paddingHorizontal="4dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:text="SCORE" android:textColor="#A9BDCE" android:textSize="11sp" />
+                <TextView android:id="@+id/hud_score" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:singleLine="true" android:autoSizeTextType="uniform"
+                    android:autoSizeMinTextSize="10sp" android:autoSizeMaxTextSize="20sp" android:autoSizeStepGranularity="1sp"
+                    android:textColor="#F4F9FF" android:textSize="20sp" android:textStyle="bold" />
+            </LinearLayout></LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="36dp"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView android:id="@+id/hud_mode" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:textColor="#70DBEF" android:textSize="11sp" android:textStyle="bold" />
+            <TextView android:id="@+id/hud_speed" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp" android:text="SPEED: NORMAL" android:textColor="#FFD348"
+                android:textSize="11sp" android:textStyle="bold" android:visibility="gone" />
+            <TextView android:id="@+id/game_menu" android:layout_width="wrap_content" android:layout_height="match_parent"
+                android:gravity="center" android:paddingHorizontal="12dp" android:clickable="true" android:focusable="true"
+                android:text="MAIN MENU" android:textColor="#C4EFFF" android:textSize="11sp" />
+        </LinearLayout>
+
         <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
-            android:layout_marginTop="14dp" android:background="@drawable/board_background"
+            android:layout_marginTop="2dp" android:background="@drawable/board_background"
             android:clipToOutline="true" android:padding="3dp">
             <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
                 android:orientation="horizontal" android:paddingVertical="12dp">
@@ -41,12 +84,18 @@
                 <ImageView android:layout_width="2dp" android:layout_height="match_parent"
                     android:importantForAccessibility="no" android:scaleType="fitXY" android:src="@drawable/lane_dashes" />
                 <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+                <ImageView android:layout_width="2dp" android:layout_height="match_parent"
+                    android:importantForAccessibility="no" android:scaleType="fitXY" android:src="@drawable/lane_dashes" />
+                <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+                <ImageView android:layout_width="2dp" android:layout_height="match_parent"
+                    android:importantForAccessibility="no" android:scaleType="fitXY" android:src="@drawable/lane_dashes" />
+                <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
             </LinearLayout>
             <GridLayout android:id="@+id/main_GRID_road" android:layout_width="match_parent"
-                android:layout_height="match_parent" android:columnCount="3" android:rowCount="5" />
+                android:layout_height="match_parent" android:columnCount="5" android:rowCount="10" />
         </FrameLayout>
 
-        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        <LinearLayout android:id="@+id/game_controls" android:layout_width="match_parent" android:layout_height="wrap_content"
             android:layout_marginTop="12dp" android:gravity="center_vertical" android:orientation="horizontal">
             <androidx.appcompat.widget.AppCompatButton android:id="@+id/main_BTN_left" style="?android:attr/borderlessButtonStyle"
                 android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1"
@@ -74,13 +123,17 @@
             <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
                 android:layout_marginTop="12dp" android:fontFamily="sans-serif-condensed" android:gravity="center"
                 android:text="GAME OVER" android:textColor="#F5FAFF" android:textSize="36sp" android:textStyle="bold" />
-            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:layout_marginTop="10dp" android:gravity="center" android:text="Ready for another run?"
+            <TextView android:id="@+id/main_LBL_finalStats" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:gravity="center"
                 android:textColor="#B4C5D5" android:textSize="15sp" />
             <androidx.appcompat.widget.AppCompatButton android:id="@+id/main_BTN_playAgain" style="?android:attr/borderlessButtonStyle"
                 android:layout_width="match_parent" android:layout_height="58dp" android:layout_marginTop="26dp"
                 android:background="@drawable/retry_button" android:backgroundTint="@null" android:letterSpacing="0.08"
                 android:text="PLAY AGAIN" android:textColor="#071423" android:textSize="14sp" android:textStyle="bold" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/game_over_menu" style="?android:attr/borderlessButtonStyle"
+                android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="10dp"
+                android:background="@drawable/control_button" android:backgroundTint="@null"
+                android:text="MAIN MENU" android:textColor="#DDF8FF" android:textSize="14sp" />
         </LinearLayout>
     </FrameLayout>
 </FrameLayout>
